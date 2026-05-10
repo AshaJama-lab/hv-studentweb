@@ -82,4 +82,4 @@ För problem med Git i OneDrive (dubious ownership), se Git safe.directory eller
 
 bash
 Copy code
-git config --global --add safe.directory "C:/Users/asja0008/OneDrive - Högskolan Vä
+git config --global --add safe.directory "C:/Users/asja0008/OneDrive - Högskolan Väst
